@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0711">
+  <title>RESPECT BLOCK | الموقع الرسمي</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span>RESPECT</span> BLOCK</a>
+  <nav>
+    <a href="#home">الرئيسية</a><a href="#store">المتجر</a><a href="#support">الدعم الفني</a><a href="#community">الديسكورد</a>
+  </nav>
+  <a class="btn" id="loginBtn" href="/api/login">تسجيل الدخول عبر Discord</a>
+  <div class="user" id="userBox" hidden><img id="avatar" alt=""><span id="username"></span><button class="btn secondary" id="logoutBtn">خروج</button></div>
+</header>
+
+<main>
+<section class="hero section" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">الموقع الرسمي لسيرفر فايف إم</p>
+    <h1>عش التجربة.<br><span>اصنع قصتك.</span></h1>
+    <p>مرحباً بك في Respect Block. من هنا تقدر تتصفح المتجر، تتابع مشترياتك، وتتواصل مع فريق الدعم الفني وتوصل لمجتمعنا في Discord.</p>
+    <div class="actions"><a class="btn" href="#store">تصفح المتجر</a><a class="btn secondary" href="#support">تواصل مع الدعم</a></div>
+  </div>
+  <div class="hero-art"><div class="glow-logo">RESPECT<br>BLOCK</div><p>ROLEPLAY COMMUNITY</p></div>
+</section>
+
+<section class="section" id="store">
+  <div class="section-heading"><div><h2>المتجر</h2><p>اختر المنتج وأضفه إلى سلة المشتريات.</p></div><span class="pill" id="cartCount">السلة: 0</span></div>
+  <div class="products" id="products"></div>
+  <div class="cart panel">
+    <div><h3>سلة المشتريات</h3><p id="cartSummary">السلة فارغة حالياً.</p></div>
+    <div class="cart-actions"><button class="btn secondary" id="clearCart">إفراغ السلة</button><button class="btn" id="checkout">متابعة للدفع</button></div>
+    <small>الدفع الإلكتروني غير مفعل في هذه النسخة. لن يتم خصم أي مبلغ.</small>
+  </div>
+</section>
+
+<section class="section" id="support">
+  <div class="section-heading"><div><h2>الدعم الفني</h2><p>أرسل طلبك وسيظهر ضمن قائمة طلبات الدعم في هذه الصفحة التجريبية.</p></div></div>
+  <div class="support-grid">
+    <form class="panel form" id="ticketForm">
+      <label>عنوان الطلب<input id="ticketTitle" required maxlength="100" placeholder="مثال: مشكلة في عملية شراء"></label>
+      <label>نوع الطلب<select id="ticketType"><option>مشكلة تقنية</option><option>استفسار عن طلب</option><option>مشكلة في المتجر</option><option>اقتراح</option></select></label>
+      <label>التفاصيل<textarea id="ticketDetails" required rows="5" placeholder="اشرح لنا المشكلة..."></textarea></label>
+      <button class="btn" type="submit">إرسال التذكرة</button>
+      <p class="notice" id="ticketNotice"></p>
+    </form>
+    <div class="panel"><h3>طلباتي على هذا الجهاز</h3><div id="ticketList" class="ticket-list"><p>لا توجد طلبات حالياً.</p></div></div>
+  </div>
+</section>
+
+<section class="section" id="community">
+  <div class="section-heading"><div><h2>مجتمع Respect Block</h2><p>تابع الإعلانات وتواصل مع اللاعبين والإدارة.</p></div></div>
+  <div class="community-grid">
+    <article class="panel"><div class="icon">◇</div><h3>Discord</h3><p>اربط حسابك للوصول إلى خدمات الأعضاء بعد تفعيل الربط.</p><a class="btn secondary" href="https://discord.com" target="_blank" rel="noreferrer">فتح Discord</a></article>
+    <article class="panel"><div class="icon">✦</div><h3>آخر الأخبار</h3><p>تابع أخبار السيرفر والتحديثات والفعاليات.</p><span class="pill">قريباً</span></article>
+    <article class="panel"><div class="icon">⌘</div><h3>مركز المساعدة</h3><p>تحتاج مساعدة؟ افتح تذكرة وسيساعدك فريق الدعم.</p><a class="btn secondary" href="#support">فتح تذكرة</a></article>
+  </div>
+</section>
+</main>
+<footer>© Respect Block — جميع الحقوق محفوظة</footer>
+<script src="/app.js"></script>
+</body>
+</html>
