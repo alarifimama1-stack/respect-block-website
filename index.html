@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0914">
+  <title>Respect Block | موقع الزوار</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">RESPECT <b>BLOCK</b></a>
+    <div id="account">
+      <a class="login" href="/api/login">تسجيل الدخول عبر Discord</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="eyebrow">مجتمع RESPECT BLOCK</span>
+      <h1>أهلاً بك في <span>Respect Block</span></h1>
+      <p>موقع مجتمع Respect Block — سجّل دخولك بحساب Discord لعرض ملفك الشخصي.</p>
+      <a class="login hero-login" href="/api/login">الدخول باستخدام Discord</a>
+    </section>
+
+    <section class="profile-area" id="profile-area" hidden>
+      <div class="profile-card">
+        <img id="profile-avatar" class="avatar" src="" alt="صورة الحساب">
+        <div>
+          <p class="muted">أنت مسجل الدخول باسم</p>
+          <h2 id="profile-name"></h2>
+          <p class="muted">ملفك الشخصي في مجتمع Respect Block</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Respect Block</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
